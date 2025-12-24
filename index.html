@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPEX Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark">
+
+<!-- SPLASH -->
+<div id="splash">
+  <div class="logo floating">+ − × ÷</div>
+  <p>© SPEX</p>
+</div>
+
+<!-- CALCULATOR -->
+<div class="calculator hidden">
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <button id="settingsBtn" class="ui-btn">⚙</button>
+    <button id="historyBtn" class="ui-btn">🕘</button>
+  </div>
+
+  <!-- DISPLAY -->
+  <input id="display" type="text" readonly />
+
+  <!-- SETTINGS -->
+  <div id="settings" class="settings hidden">
+    <label>
+      Sound
+      <input type="checkbox" id="soundToggle" checked />
+    </label>
+    <label>
+      Light Mode
+      <input type="checkbox" id="themeToggle" />
+    </label>
+  </div>
+
+  <!-- BUTTON GRID -->
+  <div class="buttons">
+
+    <button id="angleMode">DEG</button>
+    <button id="fractionMode">DEC</button>
+    <button>MC</button>
+    <button>MR</button>
+
+    <button>M+</button>
+    <button>M-</button>
+    <button>sin</button>
+    <button>cos</button>
+
+    <button>tan</button>
+    <button>sin⁻¹</button>
+    <button>cos⁻¹</button>
+    <button>tan⁻¹</button>
+
+    <button>log</button>
+    <button>ln</button>
+    <button>eˣ</button>
+    <button>√</button>
+
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button>/</button>
+
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>*</button>
+
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>-</button>
+
+    <button class="zero">0</button>
+    <button>.</button>
+    <button>+</button>
+    <button>C</button>
+
+    <button class="equals">=</button>
+
+  </div>
+</div>
+
+<!-- HISTORY -->
+<div id="historyPanel" class="history hidden">
+  <div class="history-header">
+    <span>History</span>
+    <button id="clearHistory">Clear</button>
+  </div>
+  <ul id="historyList"></ul>
+</div>
+
+<audio id="clickSound" src="assets/click.mp3"></audio>
+<script src="script.js"></script>
+
+</body>
+</html>
